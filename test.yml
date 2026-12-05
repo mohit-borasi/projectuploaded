@@ -1,0 +1,12 @@
+name: apply if condition
+
+on: push
+
+jobs:
+   newjob:
+      runs-on: ubuntu-latest
+      steps:
+        - name: check branch
+          if: github.ref = 'refs/heads/main'
+          run: echo "application is ready for deployment"
+          
